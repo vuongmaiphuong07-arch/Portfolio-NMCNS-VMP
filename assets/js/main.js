@@ -1212,35 +1212,6 @@
     };
   })();
 
-  const DirectPDFDownload = (() => {
-    return {
-      init() {
-        document.addEventListener('click', async (e) => {
-          const downloadLink = e.target.closest('a[download]');
-          if (downloadLink) {
-            e.preventDefault();
-            const url = downloadLink.getAttribute('href');
-            const filename = downloadLink.getAttribute('download') || url.split('/').pop();
-            try {
-              const response = await fetch(url);
-              const blob = await response.blob();
-              const blobUrl = URL.createObjectURL(blob);
-              const tempLink = document.createElement('a');
-              tempLink.href = blobUrl;
-              tempLink.download = filename;
-              document.body.appendChild(tempLink);
-              tempLink.click();
-              document.body.removeChild(tempLink);
-              URL.revokeObjectURL(blobUrl);
-            } catch (err) {
-              window.open(url, '_blank');
-            }
-          }
-        });
-      }
-    };
-  })();
-
 
   /* ──────────────────────────────────────────────
    *  INITIALISE EVERYTHING
@@ -1249,7 +1220,6 @@
    *  returns a no-op.
    * ────────────────────────────────────────────── */
   function init() {
-    DirectPDFDownload.init();
     AITerminal.init();
     LoadingScreen.init();
     CustomCursor.init();
