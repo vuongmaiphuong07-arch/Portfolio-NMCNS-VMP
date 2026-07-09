@@ -166,8 +166,9 @@ body {
   transition: background-color 0.5s var(--ease-smooth), color 0.5s var(--ease-smooth);
 }
 
+html.no-scroll,
 body.no-scroll {
-  overflow: hidden;
+  overflow: hidden !important;
 }
 
 ::selection {
@@ -1609,10 +1610,8 @@ section {
   inset: 0;
   z-index: calc(var(--z-modal) - 100);
   background: var(--bg-modal);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  overflow: hidden;
-  padding: 0;
+  overflow-y: auto;
+  padding: 40px var(--container-px);
   animation: fadeIn 0.3s var(--ease-out);
 }
 
@@ -3705,11 +3704,8 @@ mark,
 .detail-content {
   max-width: 900px;
   margin: 0 auto;
-  padding: 40px var(--container-px);
+  padding: 40px 0;
   position: relative;
-  height: 100%;
-  overflow-y: auto;
-  box-sizing: border-box;
 }
 
 /* Detail header */

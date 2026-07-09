@@ -667,7 +667,8 @@
     function open(pdfPath) {
       frame.src = pdfPath;
       modal.classList.add('active');
-      document.body.style.overflow = 'hidden';
+      document.body.classList.add('no-scroll');
+      document.documentElement.classList.add('no-scroll');
       // Focus trap
       if (closeBtn) closeBtn.focus();
     }
@@ -675,7 +676,8 @@
     function close() {
       modal.classList.remove('active');
       frame.src = '';
-      document.body.style.overflow = '';
+      document.body.classList.remove('no-scroll');
+      document.documentElement.classList.remove('no-scroll');
     }
 
     return {
@@ -1090,7 +1092,8 @@
       );
       if (target) {
         target.classList.add('active');
-        document.body.style.overflow = 'hidden';
+        document.body.classList.add('no-scroll');
+        document.documentElement.classList.add('no-scroll');
       }
     }
 
@@ -1103,7 +1106,8 @@
           panel.classList.remove('active');
           const anyActive = $$('.project-detail.active').length > 0;
           if (!anyActive) {
-            document.body.style.overflow = '';
+            document.body.classList.remove('no-scroll');
+            document.documentElement.classList.remove('no-scroll');
           }
         }
       }
@@ -1127,7 +1131,8 @@
             const activePanel = $('.project-detail.active');
             if (activePanel) {
               activePanel.classList.remove('active');
-              document.body.style.overflow = '';
+              document.body.classList.remove('no-scroll');
+              document.documentElement.classList.remove('no-scroll');
             }
           }
         });
