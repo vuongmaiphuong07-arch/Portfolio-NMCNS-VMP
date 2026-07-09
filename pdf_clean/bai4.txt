@@ -1,0 +1,30 @@
+
+=== TRANG 1 ===
+Sử dụng công cụ hợp tác trực tuyến và thể hiện chức năng quản lý, điều phối cá nhân trong dự án nhóm 1.
+Tự quản lý danh sách nhiệm vụ được giao trên công cụ quản lý - Sử dụng Excel để lên nhiệm vụ chi tiết mỗi thành viên trong nhóm cần làm, phân chia chi tiết và cụ thể, có đính kèm tài liệu tham khảo cho từng phần.
+- Sử dụng Trello kiểm tra tiến độ chung để các thành viên đều có thể theo dõi tiến độ bài làm.
+● Thách thức:
+- Phân chia công việc hợp lí giữa các thành viên - Đảm bảo công việc hoàn thành đúng tiến độ đề ra
+
+=== TRANG 2 ===
+2.
+Lịch sử chỉnh sửa, đóng góp nội dung trực tiếp trên tài liệu cộng tác - Cần chuẩn bị nội dung để trình bày trên Slides và nội dung thuyết trình.
+- Nội dung trình bày Slides:
+Ngắn gọn, súc tích, dễ hiểu.
+- Nội dung thuyết trình:
+Giải thích chi tiết, dễ hiểu và có thể phân tích các hình ảnh được trình chiếu, đưa ví dụ để làm rõ hơn các khái niệm.
+- Mỗi phần nội dung sẽ được phân cho 2 bạn, góp ý và chỉnh sửa lẫn nhau.
+● Thách thức - Cần góp ý trên cơ sở xây dựng, trao đổi để đi đến thống nhất chung giữa các thành viên - Các thành viên cần chủ động phản biện, góp ý cho nhau để hoàn thiện nội dung
+
+=== TRANG 3 ===
+
+=== TRANG 4 ===
+3.
+Tương tác, thảo luận chủ động với các thành viên khác trên công cụ giao tiếp - Vì mỗi nhiệm vụ đều được trình bày cụ thể nên tất cả các thành viên được cấp quyền truy cập đều nắm rõ được tiến độ.
+- Có thể trao đổi, góp ý trực tiếp để các thành viên hoàn thành đúng yêu cầu đề bài.
+● Thách thức:
+- Vì giao diện còn mới nên khi sử dụng một số bạn còn hơi bỡ ngỡ - Mỗi công việc của từng thành viên cần có sự góp ý chủ động, mang tính xây dựng để toàn bài được hoàn thiện hơn - Các thành viên cần chủ động bám sát tiến độ để hoàn thành đúng thời hạn đề ra
+
+=== TRANG 5 ===
+4.
+Tổ chức và lưu trữ các tệp tin cá nhân phụ trách một cách khoa học - Tài liệu tham khảo và phần thuyết trình của mỗi cá nhân sau khi hoàn thành sẽ được lưu trữ trong Drive.

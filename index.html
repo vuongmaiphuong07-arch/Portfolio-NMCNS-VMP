@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Kỹ thuật số - Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo | ULIS - ĐHQGHN">
+    <meta name="keywords" content="portfolio, ULIS, ĐHQGHN, công nghệ số, trí tuệ nhân tạo, AI, digital portfolio">
+    <meta name="author" content="Vương Mai Phương">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Digital Portfolio | Vương Mai Phương - ULIS">
+    <meta property="og:description" content="Portfolio Kỹ thuật số - Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="img/avt.jpg">
+    
+    <title>Digital Portfolio | Vương Mai Phương - ULIS</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="light-mode">
+
+    <!-- ==================== SKELETON LOADING SCREEN ==================== -->
+    <div id="loading-screen" class="skeleton-screen" aria-hidden="true">
+        <div class="skeleton-header">
+            <div class="skeleton-logo shimmer"></div>
+            <div class="skeleton-nav">
+                <div class="skeleton-nav-item shimmer"></div>
+                <div class="skeleton-nav-item shimmer"></div>
+                <div class="skeleton-nav-item shimmer"></div>
+                <div class="skeleton-nav-item shimmer"></div>
+            </div>
+        </div>
+        <div class="skeleton-hero">
+            <div class="skeleton-badge shimmer"></div>
+            <div class="skeleton-avatar shimmer"></div>
+            <div class="skeleton-title shimmer"></div>
+            <div class="skeleton-subtitle shimmer"></div>
+            <div class="skeleton-desc shimmer"></div>
+            <div class="skeleton-desc shimmer" style="width: 50%; margin: 10px auto;"></div>
+            <div class="skeleton-cta">
+                <div class="skeleton-btn shimmer"></div>
+                <div class="skeleton-btn shimmer"></div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- ==================== SCROLL PROGRESS ==================== -->
+    <div id="scroll-progress"></div>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav id="navbar" role="navigation" aria-label="Điều hướng chính">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Trang chủ">
+                <i class="fas fa-atom"></i>
+                <span>CyberLib</span>
+            </a>
+            <ul class="nav-links" id="nav-links" role="menubar">
+                <li role="none"><a href="#hero" role="menuitem" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                <li role="none"><a href="#about" role="menuitem" class="nav-link"><i class="fas fa-user-astronaut"></i> About</a></li>
+                <li role="none"><a href="#projects" role="menuitem" class="nav-link"><i class="fas fa-flask"></i> Projects</a></li>
+                <li role="none"><a href="#reflection" role="menuitem" class="nav-link"><i class="fas fa-lightbulb"></i> Reflection</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="section hero-section" aria-label="Trang chính">
+        <canvas id="particles-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-avatar-wrapper" data-aos="zoom-in" data-aos-delay="400">
+                <img src="img/avt.jpg" alt="Ảnh đại diện - Vương Mai Phương" class="hero-avatar" loading="eager">
+                <div class="avatar-status">
+                    <span class="status-dot"></span>
+                    Online
+                </div>
+            </div>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="600">
+                Vương Mai Phương
+            </h1>
+            <div class="hero-subtitle" data-aos="fade-up" data-aos-delay="800">
+                <span class="typed-prefix">&gt; </span>
+                <span id="typed-text"></span>
+                <span class="typed-cursor">|</span>
+            </div>
+            <p class="hero-desc" data-aos="fade-up" data-aos-delay="1000">
+                Chào mừng bạn đến với <strong>Cyber Library</strong> — không gian số nơi tôi lưu trữ và trình bày hành trình khám phá 
+                <em>Công nghệ số &amp; Trí tuệ nhân tạo</em> tại ULIS - ĐHQGHN.
+            </p>
+            <div class="hero-cta" data-aos="fade-up" data-aos-delay="1200">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i> Khám phá Dự án
+                </a>
+                <a href="#about" class="btn btn-outline">
+                    <i class="fas fa-user"></i> Về tôi
+                </a>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="1400">
+                <div class="stat-item">
+                    <span class="stat-number counter" data-target="6">0</span>
+                    <span class="stat-label">Bài tập</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number counter" data-target="100">0</span>
+                    <span class="stat-label">% Hoàn thành</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number counter" data-target="15">0</span>
+                    <span class="stat-label">Kỹ năng</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="floating-elements" aria-hidden="true">
+            <div class="float-el float-el-1 floating"><i class="fas fa-code"></i></div>
+            <div class="float-el float-el-2 floating"><i class="fas fa-brain"></i></div>
+            <div class="float-el float-el-3 floating"><i class="fas fa-database"></i></div>
+            <div class="float-el float-el-4 floating"><i class="fas fa-microchip"></i></div>
+            <div class="float-el float-el-5 floating"><i class="fas fa-robot"></i></div>
+            <div class="float-el float-el-6 floating"><i class="fas fa-network-wired"></i></div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section" aria-label="Giới thiệu bản thân">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-terminal"></i> whoami</span>
+                <h2 class="section-title">Giới Thiệu Bản Thân</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card bio-card" data-aos="fade-right" data-aos-delay="200">
+                    <div class="card-glow"></div>
+                    <div class="bio-header">
+                        <div class="bio-avatar">
+                            <img src="img/avt.jpg" alt="Vương Mai Phương" loading="lazy" width="120" height="120">
+                        </div>
+                        <div class="bio-info">
+                            <h3>Vương Mai Phương</h3>
+                            <p class="bio-major"><i class="fas fa-graduation-cap"></i> Ngôn ngữ Hàn</p>
+                            <p class="bio-school"><i class="fas fa-university"></i> ULIS - ĐHQGHN</p>
+                        </div>
+                    </div>
+                    <div class="bio-details">
+                        <div class="bio-item">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <strong>Sở thích</strong>
+                                <p>Nghiên cứu văn hóa Hàn Quốc, thiết kế đồ họa, khám phá công nghệ AI, đọc sách và sáng tạo nội dung số</p>
+                            </div>
+                        </div>
+                        <div class="bio-item">
+                            <i class="fas fa-bullseye"></i>
+                            <div>
+                                <strong>Mục tiêu học tập</strong>
+                                <p>Thành thạo các kỹ năng số, hiểu sâu về AI và ứng dụng trong ngôn ngữ học, phát triển tư duy sáng tạo liên ngành</p>
+                            </div>
+                        </div>
+                        <div class="bio-item">
+                            <i class="fas fa-compass"></i>
+                            <div>
+                                <strong>Định hướng phát triển</strong>
+                                <p>Trở thành nhà nghiên cứu kết hợp ngôn ngữ - văn hóa với công nghệ số, ứng dụng AI trong giảng dạy và truyền thông đa phương tiện</p>
+                            </div>
+                        </div>
+                        <div class="bio-item">
+                            <i class="fas fa-flag"></i>
+                            <div>
+                                <strong>Mục tiêu Portfolio</strong>
+                                <p>Thể hiện các kỹ năng số đã học, lưu trữ sản phẩm cá nhân để dễ dàng truy cập và chia sẻ, tạo nền tảng cho sự phát triển chuyên môn tương lai</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bio-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Công nghệ không thay thế con người, mà giúp con người vượt qua giới hạn của chính mình."</p>
+                    </div>
+                </div>
+
+                <div class="about-card skills-card" data-aos="fade-left" data-aos-delay="400">
+                    <div class="card-glow"></div>
+                    <h3 class="card-title"><i class="fas fa-chart-bar"></i> Skill Overview</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-folder-tree"></i> Quản lý tệp tin</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-level: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-search"></i> Tìm kiếm thông tin</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-level: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-terminal"></i> Prompt Engineering</span>
+                                <span class="skill-percent">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-level: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-users"></i> Hợp tác trực tuyến</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-level: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-wand-magic-sparkles"></i> AI tạo sinh</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-level: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-shield-halved"></i> AI có trách nhiệm</span>
+                                <span class="skill-percent">93%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-level: 93%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="ai-terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="terminal-title"><i class="fas fa-terminal"></i> Korean AI Assistant v1.0</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-screen" id="terminal-screen">
+                                <div class="terminal-line"><span class="terminal-prompt">system:</span> Initializing Korean-AI-Agent... done.</div>
+                                <div class="terminal-line"><span class="terminal-prompt">K-AI-Agent &gt;</span> Annyeong! Tôi là trợ lý AI chuyên ngành Ngôn ngữ Hàn của Mai Phương. Hãy chọn một tác vụ tiếng Hàn bên dưới:</div>
+                            </div>
+                            <div class="terminal-controls">
+                                <button class="terminal-btn" data-question="translate"><i class="fas fa-language"></i> Dịch thuật AI</button>
+                                <button class="terminal-btn" data-question="grammar"><i class="fas fa-book"></i> Ngữ pháp AI</button>
+                                <button class="terminal-btn" data-question="dialogue"><i class="fas fa-comments"></i> Đàm thoại AI</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Learning Timeline -->
+            <div class="timeline-section" data-aos="fade-up" data-aos-delay="200">
+                <h3 class="subsection-title"><i class="fas fa-clock-rotate-left"></i> Hành Trình Học Tập</h3>
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-dot"><i class="fas fa-play"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Tuần 1-2</span>
+                            <h4>Khởi đầu: Máy tính &amp; Thiết bị ngoại vi</h4>
+                            <p>Làm quen với các thao tác cơ bản trên máy tính, quản lý tệp tin và thư mục.</p>
+                            <div class="timeline-tags">
+                                <span class="tag">File Explorer</span>
+                                <span class="tag">Windows</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"><i class="fas fa-search"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Tuần 3-4</span>
+                            <h4>Khai phá: Dữ liệu &amp; Thông tin</h4>
+                            <p>Rèn luyện kỹ năng tìm kiếm học thuật trên Google Scholar, đánh giá nguồn thông tin tin cậy.</p>
+                            <div class="timeline-tags">
+                                <span class="tag">Google Scholar</span>
+                                <span class="tag">Đánh giá nguồn</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-dot"><i class="fas fa-robot"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Tuần 5-6</span>
+                            <h4>Tổng quan: Trí tuệ nhân tạo</h4>
+                            <p>Tìm hiểu Prompt Engineering, thực hành viết prompt hiệu quả cho các tác vụ học tập.</p>
+                            <div class="timeline-tags">
+                                <span class="tag">Prompt Engineering</span>
+                                <span class="tag">ChatGPT</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"><i class="fas fa-people-group"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Tuần 7-8</span>
+                            <h4>Kết nối: Hợp tác trong Môi trường số</h4>
+                            <p>Sử dụng Excel, Trello và Google Drive để quản lý dự án nhóm hiệu quả.</p>
+                            <div class="timeline-tags">
+                                <span class="tag">Trello</span>
+                                <span class="tag">Google Drive</span>
+                                <span class="tag">Excel</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-right">
+                        <div class="timeline-dot"><i class="fas fa-palette"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Tuần 9-10</span>
+                            <h4>Sáng tạo: Nội dung số với AI</h4>
+                            <p>Tạo sản phẩm Infographic về An ninh mạng bằng Gemini AI, Midjourney và Canva AI.</p>
+                            <div class="timeline-tags">
+                                <span class="tag">Gemini AI</span>
+                                <span class="tag">Midjourney</span>
+                                <span class="tag">Canva</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-aos="fade-left">
+                        <div class="timeline-dot"><i class="fas fa-shield-halved"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Tuần 11-12</span>
+                            <h4>Trách nhiệm: An toàn &amp; Liêm chính</h4>
+                            <p>Nghiên cứu chính sách AI của ULIS, xây dựng bộ nguyên tắc sử dụng AI có trách nhiệm.</p>
+                            <div class="timeline-tags">
+                                <span class="tag">Đạo đức AI</span>
+                                <span class="tag">Liêm chính</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="section" aria-label="Dự án và bài tập">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-terminal"></i> ls ./projects</span>
+                <h2 class="section-title">Dự Án &amp; Bài Tập</h2>
+                <div class="section-line"></div>
+                <p class="section-desc">Tổng hợp 6 bài tập thành phần từ môn "Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo"</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- ===== PROJECT 1 ===== -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-project="1">
+                    <div class="card-glow"></div>
+                    <div class="project-number">01</div>
+                    <div class="project-icon"><i class="fas fa-folder-tree"></i></div>
+                    <div class="project-badge">Bài tập 1</div>
+                    <h3 class="project-title">Bài 1: Máy tính và các thiết bị ngoại vi</h3>
+                    <p class="project-subtitle">Thao tác cơ bản với tệp tin và thư mục</p>
+                    <div class="project-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="--progress: 100%"></div></div>
+                        <span class="progress-text">100%</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag"><i class="fas fa-check"></i> File Explorer</span>
+                        <span class="tag"><i class="fas fa-check"></i> Windows</span>
+                    </div>
+                    <button class="btn-expand" aria-label="Xem chi tiết bài 1">
+                        <span>Xem chi tiết</span> <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+
+                <div class="project-detail" id="detail-1" data-project="1">
+                    <div class="detail-content">
+                        <button class="detail-close" aria-label="Đóng"><i class="fas fa-times"></i></button>
+                        <div class="detail-header">
+                            <div class="detail-icon"><i class="fas fa-folder-tree"></i></div>
+                            <div>
+                                <h3>Bài 1: Máy tính và các thiết bị ngoại vi</h3>
+                                <p class="detail-meta">Bài tập 1 | Thao tác cơ bản với tệp tin và thư mục</p>
+                            </div>
+                        </div>
+                        <div class="detail-grid">
+                            <div class="detail-section">
+                                <h4><i class="fas fa-bullseye"></i> Mục tiêu</h4>
+                                <p>Thực hành thao tác cơ bản với tệp tin và thư mục trên hệ điều hành Windows: tạo, đổi tên, sao chép, di chuyển, xóa và khôi phục tệp tin.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-book-open"></i> Kiến thức đạt được</h4>
+                                <ul>
+                                    <li>Sử dụng File Explorer trên Windows (phím tắt Windows + E)</li>
+                                    <li>Truy cập ổ đĩa và hệ thống thư mục (This PC, Documents)</li>
+                                    <li>Quy tắc đặt tên thư mục: ThucHanh_HoTenSinhVien</li>
+                                    <li>Tạo tệp văn bản (.txt) và thư mục con</li>
+                                    <li>Phân biệt Copy &amp; Paste (Ctrl+C/V) và Cut &amp; Paste (Ctrl+X/V)</li>
+                                    <li>Xóa tệp qua Recycle Bin và xóa vĩnh viễn (Shift+Delete)</li>
+                                    <li>Khôi phục tệp từ Recycle Bin (Restore)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-list-check"></i> Quy trình thực hiện</h4>
+                                <div class="process-steps">
+                                    <div class="step"><span class="step-num">1</span> Mở File Explorer bằng Windows + E</div>
+                                    <div class="step"><span class="step-num">2</span> Truy cập ổ đĩa D: hoặc E:</div>
+                                    <div class="step"><span class="step-num">3</span> Tạo thư mục ThucHanh_NguyenVanA</div>
+                                    <div class="step"><span class="step-num">4</span> Tạo tệp GhiChu.txt, đổi tên thành GhiChuQuanTrong.txt</div>
+                                    <div class="step"><span class="step-num">5</span> Tạo thư mục con TaiLieu</div>
+                                    <div class="step"><span class="step-num">6</span> Copy tệp vào TaiLieu (Ctrl+C → Ctrl+V)</div>
+                                    <div class="step"><span class="step-num">7</span> Di chuyển tệp DiChuyen.txt (Ctrl+X → Ctrl+V)</div>
+                                    <div class="step"><span class="step-num">8</span> Xóa tệp (Delete) và xóa vĩnh viễn (Shift+Delete)</div>
+                                    <div class="step"><span class="step-num">9</span> Khôi phục tệp từ Recycle Bin</div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-star"></i> Điểm nổi bật</h4>
+                                <p>Nắm vững cấu trúc thư mục tối ưu và quy tắc đặt tên chuẩn, kèm ảnh chụp minh họa từng bước. Phân biệt rõ ràng giữa sao chép và di chuyển.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-exclamation-triangle"></i> Khó khăn</h4>
+                                <p>Ban đầu nhầm lẫn giữa Copy và Cut, cần luyện tập nhiều lần. Xóa vĩnh viễn Shift+Delete không thể hoàn tác nên cần cẩn thận.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-trophy"></i> Kết quả</h4>
+                                <p>Hoàn thành đầy đủ 12 bước thực hành với ảnh chụp minh họa, thành thạo các thao tác quản lý tệp tin cơ bản trên Windows.</p>
+                            </div>
+                            <div class="detail-section skills-used">
+                                <h4><i class="fas fa-wrench"></i> Kỹ năng sử dụng</h4>
+                                <div class="skill-tags"><span>File Explorer</span><span>Keyboard Shortcuts</span><span>File Management</span><span>Windows OS</span></div>
+                            </div>
+                        </div>
+                        <div class="detail-actions">
+                            <a href="baitap/bai1.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Mở PDF</a>
+                            <a href="baitap/bai1.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Tải PDF</a>
+                            <button class="btn btn-ghost" data-pdf="baitap/bai1.pdf"><i class="fas fa-eye"></i> Preview</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== PROJECT 2 ===== -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-project="2">
+                    <div class="card-glow"></div>
+                    <div class="project-number">02</div>
+                    <div class="project-icon"><i class="fas fa-magnifying-glass-chart"></i></div>
+                    <div class="project-badge">Bài tập 2</div>
+                    <h3 class="project-title">Bài 2: Khai thác dữ liệu và thông tin</h3>
+                    <p class="project-subtitle">Tìm kiếm và đánh giá thông tin học thuật</p>
+                    <div class="project-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="--progress: 100%"></div></div>
+                        <span class="progress-text">100%</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag"><i class="fas fa-check"></i> Google Scholar</span>
+                        <span class="tag"><i class="fas fa-check"></i> Hallyu</span>
+                    </div>
+                    <button class="btn-expand" aria-label="Xem chi tiết bài 2"><span>Xem chi tiết</span> <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+                <div class="project-detail" id="detail-2" data-project="2">
+                    <div class="detail-content">
+                        <button class="detail-close" aria-label="Đóng"><i class="fas fa-times"></i></button>
+                        <div class="detail-header">
+                            <div class="detail-icon"><i class="fas fa-magnifying-glass-chart"></i></div>
+                            <div>
+                                <h3>Bài 2: Khai thác dữ liệu và thông tin</h3>
+                                <p class="detail-meta">Bài tập 2 | Tìm kiếm và đánh giá thông tin học thuật</p>
+                            </div>
+                        </div>
+                        <div class="detail-grid">
+                            <div class="detail-section">
+                                <h4><i class="fas fa-bullseye"></i> Mục tiêu</h4>
+                                <p>Trình bày kết quả tìm kiếm học thuật bằng toán tử nâng cao và bảng đánh giá nguồn tin. Chủ đề: Ảnh hưởng của Hallyu đến động lực học tiếng Hàn tại Việt Nam.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-book-open"></i> Kiến thức đạt được</h4>
+                                <ul>
+                                    <li>Sử dụng cơ sở dữ liệu học thuật: Google Scholar, Microsoft Academic, VNULIC</li>
+                                    <li>Xây dựng từ khóa trọng tâm (Động lực học tiếng Hàn, Hallyu, Quyền lực mềm)</li>
+                                    <li>Thu thập và phân tích 10 tài liệu tham khảo từ nhiều nguồn</li>
+                                    <li>Đánh giá theo tiêu chí: tác giả, cơ quan xuất bản, phương pháp, trích dẫn, tính cập nhật</li>
+                                    <li>Xếp hạng độ tin cậy: Rất cao, Cao, Trung bình, Kém</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-clipboard-list"></i> Tóm tắt học thuật</h4>
+                                <p>Nghiên cứu phân tích mối liên hệ giữa "Làn sóng Hàn Quốc" (Hallyu) — đặc biệt K-Pop và K-Drama — với động lực học tiếng Hàn của sinh viên Việt Nam. Sử dụng 10 nguồn tài liệu từ Google Scholar, KCI, ĐHQGHN, Routledge, NUS Press, Korea Foundation, Statista.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-star"></i> Điểm nổi bật</h4>
+                                <p>Bảng đánh giá 10 nguồn tài liệu với tiêu chí đa chiều, bao gồm cả quốc tế (Kim S.J., Lee H.Y., Dörnyei Z.) và Việt Nam (Đào T.H., Trần K.N.). Phân lớn có độ tin cậy Cao đến Rất cao.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-trophy"></i> Kết quả</h4>
+                                <p>Hoàn thành bảng tổng hợp 10 nguồn tài liệu với đánh giá và xếp hạng độ tin cậy đầy đủ.</p>
+                            </div>
+                            <div class="detail-section skills-used">
+                                <h4><i class="fas fa-wrench"></i> Kỹ năng sử dụng</h4>
+                                <div class="skill-tags"><span>Google Scholar</span><span>Đánh giá nguồn</span><span>Tư duy phản biện</span><span>Phân tích học thuật</span></div>
+                            </div>
+                        </div>
+                        <div class="detail-actions">
+                            <a href="baitap/bai2 (2).pdf" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Mở PDF</a>
+                            <a href="baitap/bai2 (2).pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Tải PDF</a>
+                            <button class="btn btn-ghost" data-pdf="baitap/bai2 (2).pdf"><i class="fas fa-eye"></i> Preview</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== PROJECT 3 ===== -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-project="3">
+                    <div class="card-glow"></div>
+                    <div class="project-number">03</div>
+                    <div class="project-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                    <div class="project-badge">Bài tập 2</div>
+                    <h3 class="project-title">Bài 3: Tổng quan về trí tuệ nhân tạo</h3>
+                    <p class="project-subtitle">Viết Prompt hiệu quả cho các tác vụ học tập</p>
+                    <div class="project-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="--progress: 100%"></div></div>
+                        <span class="progress-text">100%</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag"><i class="fas fa-check"></i> Prompt</span>
+                        <span class="tag"><i class="fas fa-check"></i> AI</span>
+                    </div>
+                    <button class="btn-expand" aria-label="Xem chi tiết bài 3"><span>Xem chi tiết</span> <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+                <div class="project-detail" id="detail-3" data-project="3">
+                    <div class="detail-content">
+                        <button class="detail-close" aria-label="Đóng"><i class="fas fa-times"></i></button>
+                        <div class="detail-header">
+                            <div class="detail-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                            <div>
+                                <h3>Bài 3: Tổng quan về trí tuệ nhân tạo</h3>
+                                <p class="detail-meta">Bài tập 2 | Viết Prompt hiệu quả cho các tác vụ học tập</p>
+                            </div>
+                        </div>
+                        <div class="detail-grid">
+                            <div class="detail-section">
+                                <h4><i class="fas fa-bullseye"></i> Mục tiêu</h4>
+                                <p>So sánh Prompt ban đầu và Prompt cải tiến cùng kết quả đầu ra từ AI. Thực hành 3 tác vụ: tóm tắt tài liệu, giải thích khái niệm, tạo câu hỏi ôn tập.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-book-open"></i> Kiến thức đạt được</h4>
+                                <ul>
+                                    <li>Phân tích tác vụ học tập trước khi viết prompt (mục tiêu + thách thức)</li>
+                                    <li>Xây dựng 3 cấp độ prompt: cơ bản → cải tiến → nâng cao</li>
+                                    <li>Kỹ thuật Role-playing: gán vai "Giáo sư Văn hóa học" cho AI</li>
+                                    <li>Kỹ thuật Negative Constraint: "Không trộn lẫn với định nghĩa khác"</li>
+                                    <li>Kỹ thuật Step-by-step: chia prompt thành các bước tuần tự</li>
+                                    <li>Áp dụng Bloom's Taxonomy (Nhận biết → Đánh giá)</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-exchange-alt"></i> So sánh Prompt</h4>
+                                <div class="prompt-compare">
+                                    <div class="prompt-box prompt-basic">
+                                        <h5><i class="fas fa-circle-xmark"></i> Prompt cơ bản</h5>
+                                        <code>"Hãy tóm tắt nội dung phần 'Khái niệm văn hóa' trong cuốn 'Cơ sở văn hóa Việt Nam' của Trần Quốc Vượng."</code>
+                                        <p class="prompt-result">→ AI trả lời chung chung, tự bịa định nghĩa từ internet.</p>
+                                    </div>
+                                    <div class="prompt-box prompt-advanced">
+                                        <h5><i class="fas fa-circle-check"></i> Prompt nâng cao</h5>
+                                        <code>"Bạn là Giáo sư chuyên ngành Văn hóa học... Bước 1: Trích xuất định nghĩa... Bước 2: Phân tích logic... Bước 3: Tổng hợp bảng... Yêu cầu: Chỉ dữ liệu của Trần Quốc Vượng. Không trộn lẫn."</code>
+                                        <p class="prompt-result">→ Kết quả chính xác, học thuật, bám sát tài liệu gốc.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-lightbulb"></i> Phân tích hiệu quả</h4>
+                                <p>"Cấu trúc prompt phản ánh chính xác cấu trúc tư duy của người viết. Bạn không thể nhận được câu trả lời sắc sảo từ câu hỏi hời hợt." Prompt nâng cao ép AI đi qua mô hình "Tảng băng trôi" trước khi đưa ví dụ.</p>
+                            </div>
+                            <div class="detail-section skills-used">
+                                <h4><i class="fas fa-wrench"></i> Kỹ năng sử dụng</h4>
+                                <div class="skill-tags"><span>Prompt Engineering</span><span>ChatGPT</span><span>Tư duy phản biện</span><span>Bloom's Taxonomy</span></div>
+                            </div>
+                        </div>
+                        <div class="detail-actions">
+                            <a href="baitap/bai3.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Mở PDF</a>
+                            <a href="baitap/bai3.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Tải PDF</a>
+                            <button class="btn btn-ghost" data-pdf="baitap/bai3.pdf"><i class="fas fa-eye"></i> Preview</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== PROJECT 4 ===== -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-project="4">
+                    <div class="card-glow"></div>
+                    <div class="project-number">04</div>
+                    <div class="project-icon"><i class="fas fa-people-group"></i></div>
+                    <div class="project-badge">Bài tập 3</div>
+                    <h3 class="project-title">Bài 4: Giao tiếp và hợp tác trong môi trường số</h3>
+                    <p class="project-subtitle">Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</p>
+                    <div class="project-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="--progress: 100%"></div></div>
+                        <span class="progress-text">100%</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag"><i class="fas fa-check"></i> Trello</span>
+                        <span class="tag"><i class="fas fa-check"></i> Google Drive</span>
+                    </div>
+                    <button class="btn-expand" aria-label="Xem chi tiết bài 4"><span>Xem chi tiết</span> <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+                <div class="project-detail" id="detail-4" data-project="4">
+                    <div class="detail-content">
+                        <button class="detail-close" aria-label="Đóng"><i class="fas fa-times"></i></button>
+                        <div class="detail-header">
+                            <div class="detail-icon"><i class="fas fa-people-group"></i></div>
+                            <div>
+                                <h3>Bài 4: Giao tiếp và hợp tác trong môi trường số</h3>
+                                <p class="detail-meta">Bài tập 3 | Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</p>
+                            </div>
+                        </div>
+                        <div class="detail-grid">
+                            <div class="detail-section">
+                                <h4><i class="fas fa-bullseye"></i> Mục tiêu</h4>
+                                <p>Minh chứng việc sử dụng công cụ quản lý dự án nhóm và cách thức phối hợp trực tuyến.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-book-open"></i> Kiến thức đạt được</h4>
+                                <ul>
+                                    <li>Sử dụng Excel lên danh sách nhiệm vụ chi tiết, phân chia cho từng thành viên</li>
+                                    <li>Sử dụng Trello kiểm tra tiến độ chung của nhóm</li>
+                                    <li>Chuẩn bị nội dung Slides ngắn gọn và nội dung thuyết trình chi tiết</li>
+                                    <li>Phân công mỗi phần cho 2 người, góp ý và chỉnh sửa lẫn nhau</li>
+                                    <li>Tương tác, thảo luận chủ động với thành viên trên công cụ giao tiếp</li>
+                                    <li>Lưu trữ tài liệu khoa học trên Google Drive</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-star"></i> Điểm nổi bật</h4>
+                                <p>Lịch sử chỉnh sửa rõ ràng trên tài liệu cộng tác. Mỗi thành viên được cấp quyền truy cập nắm rõ tiến độ. Tài liệu lưu trữ có tổ chức trong Drive.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-exclamation-triangle"></i> Khó khăn</h4>
+                                <p>Phân chia công việc hợp lý, đảm bảo đúng tiến độ. Giao diện Trello còn mới nên một số bạn bỡ ngỡ.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-trophy"></i> Kết quả</h4>
+                                <p>Hoàn thành đầy đủ 4 yêu cầu: quản lý nhiệm vụ, lịch sử chỉnh sửa, thảo luận chủ động, lưu trữ khoa học.</p>
+                            </div>
+                            <div class="detail-section skills-used">
+                                <h4><i class="fas fa-wrench"></i> Kỹ năng sử dụng</h4>
+                                <div class="skill-tags"><span>Excel</span><span>Trello</span><span>Google Drive</span><span>Teamwork</span><span>Communication</span></div>
+                            </div>
+                        </div>
+                        <div class="detail-actions">
+                            <a href="baitap/bai4.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Mở PDF</a>
+                            <a href="baitap/bai4.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Tải PDF</a>
+                            <button class="btn btn-ghost" data-pdf="baitap/bai4.pdf"><i class="fas fa-eye"></i> Preview</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== PROJECT 5 ===== -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-project="5">
+                    <div class="card-glow"></div>
+                    <div class="project-number">05</div>
+                    <div class="project-icon"><i class="fas fa-palette"></i></div>
+                    <div class="project-badge">Bài tập 2</div>
+                    <h3 class="project-title">Bài 5: Sáng tạo nội dung số</h3>
+                    <p class="project-subtitle">Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</p>
+                    <div class="project-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="--progress: 100%"></div></div>
+                        <span class="progress-text">100%</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag"><i class="fas fa-check"></i> Gemini</span>
+                        <span class="tag"><i class="fas fa-check"></i> Midjourney</span>
+                        <span class="tag"><i class="fas fa-check"></i> Canva</span>
+                    </div>
+                    <button class="btn-expand" aria-label="Xem chi tiết bài 5"><span>Xem chi tiết</span> <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+                <div class="project-detail" id="detail-5" data-project="5">
+                    <div class="detail-content">
+                        <button class="detail-close" aria-label="Đóng"><i class="fas fa-times"></i></button>
+                        <div class="detail-header">
+                            <div class="detail-icon"><i class="fas fa-palette"></i></div>
+                            <div>
+                                <h3>Bài 5: Sáng tạo nội dung số</h3>
+                                <p class="detail-meta">Bài tập 2 | Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</p>
+                            </div>
+                        </div>
+                        <div class="detail-grid">
+                            <div class="detail-section">
+                                <h4><i class="fas fa-bullseye"></i> Mục tiêu</h4>
+                                <p>Trưng bày sản phẩm Infographic về An ninh mạng được hỗ trợ bởi bộ ba AI: Gemini (nội dung), Midjourney (hình ảnh), Canva AI (thiết kế).</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-book-open"></i> Kiến thức đạt được</h4>
+                                <ul>
+                                    <li><strong>Gemini AI:</strong> Chuẩn bị nội dung về thực trạng, nguyên nhân, hậu quả và giải pháp an ninh mạng</li>
+                                    <li><strong>Midjourney:</strong> Tạo hình ảnh, nhãn dán minh họa sinh động</li>
+                                    <li><strong>Canva AI:</strong> Thiết kế Infographic hoàn thiện với Magic Studio</li>
+                                    <li>Chỉnh sửa sáng tạo: chắt lọc từ nguồn chính thống (Bộ Công an, Báo Lao Động)</li>
+                                    <li>Phân tích vai trò AI: "Hệ điều hành nhận thức mới" với 3 mức độ năng lực</li>
+                                    <li>Vấn đề đạo đức: Data Scraping, bản quyền, Deepfake</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-clipboard-list"></i> Tóm tắt: Infographic "An ninh mạng"</h4>
+                                <div class="summary-highlight">
+                                    <ol>
+                                        <li><strong>Thực trạng:</strong> Ransomware tăng 70%, 90% tấn công từ Phishing, AI Deepfake</li>
+                                        <li><strong>Nguyên nhân:</strong> Yếu tố con người (mật khẩu yếu) + Kỹ thuật (hệ thống lỗi thời)</li>
+                                        <li><strong>Hậu quả:</strong> Thiệt hại tài chính, khủng hoảng danh tiếng, rò rỉ dữ liệu Dark Web</li>
+                                        <li><strong>Giải pháp 4A:</strong> Awareness, Authentication, Updates, Access Control</li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-star"></i> Điểm nổi bật</h4>
+                                <p>Báo cáo "Kỷ nguyên cộng sinh" phân tích "Bẫy trung bình cộng" của AI, chiến lược "Mô hình Cộng sinh Thích ứng". Case study: quy trình Visual Storytelling trong 24 giờ với Gemini + Midjourney + Canva.</p>
+                            </div>
+                            <div class="detail-section skills-used">
+                                <h4><i class="fas fa-wrench"></i> Kỹ năng sử dụng</h4>
+                                <div class="skill-tags"><span>Gemini AI</span><span>Midjourney</span><span>Canva AI</span><span>Infographic Design</span><span>AI Analysis</span></div>
+                            </div>
+                        </div>
+                        <div class="detail-actions">
+                            <a href="baitap/bai5.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Mở PDF</a>
+                            <a href="baitap/bai5.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Tải PDF</a>
+                            <button class="btn btn-ghost" data-pdf="baitap/bai5.pdf"><i class="fas fa-eye"></i> Preview</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== PROJECT 6 ===== -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-project="6">
+                    <div class="card-glow"></div>
+                    <div class="project-number">06</div>
+                    <div class="project-icon"><i class="fas fa-shield-halved"></i></div>
+                    <div class="project-badge">Bài tập 4</div>
+                    <h3 class="project-title">Bài 6: An toàn và liêm chính học thuật trong môi trường số</h3>
+                    <p class="project-subtitle">Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</p>
+                    <div class="project-progress">
+                        <div class="progress-bar"><div class="progress-fill" style="--progress: 100%"></div></div>
+                        <span class="progress-text">100%</span>
+                    </div>
+                    <div class="project-tags">
+                        <span class="tag"><i class="fas fa-check"></i> Đạo đức</span>
+                        <span class="tag"><i class="fas fa-check"></i> Liêm chính</span>
+                    </div>
+                    <button class="btn-expand" aria-label="Xem chi tiết bài 6"><span>Xem chi tiết</span> <i class="fas fa-chevron-down"></i></button>
+                </div>
+
+                <div class="project-detail" id="detail-6" data-project="6">
+                    <div class="detail-content">
+                        <button class="detail-close" aria-label="Đóng"><i class="fas fa-times"></i></button>
+                        <div class="detail-header">
+                            <div class="detail-icon"><i class="fas fa-shield-halved"></i></div>
+                            <div>
+                                <h3>Bài 6: An toàn và liêm chính học thuật trong môi trường số</h3>
+                                <p class="detail-meta">Bài tập 4 | Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</p>
+                            </div>
+                        </div>
+                        <div class="detail-grid">
+                            <div class="detail-section">
+                                <h4><i class="fas fa-bullseye"></i> Mục tiêu</h4>
+                                <p>Trình bày bộ nguyên tắc cá nhân về sử dụng AI có trách nhiệm. Phân tích chính sách AI của ULIS - ĐHQGHN và các vấn đề đạo đức liên quan.</p>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-book-open"></i> Kiến thức đạt được</h4>
+                                <ul>
+                                    <li>Chính sách AI của ULIS: "Chủ động thích ứng và Kiểm soát ranh giới học thuật"</li>
+                                    <li>3 trụ cột: Thừa nhận AI (minh bạch), Đổi mới đánh giá (vấn đáp), Khuyến khích ứng dụng</li>
+                                    <li>So sánh: ULIS vs HUST/UET vs RMIT/VinUni</li>
+                                    <li>3 vấn đề đạo đức: Ranh giới hỗ trợ/gian lận, Sở hữu trí tuệ, Tác động kỹ năng</li>
+                                    <li>Nguy cơ "Teo tóp tư duy" (Cognitive Atrophy) khi lạm dụng AI</li>
+                                </ul>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-gavel"></i> 5 Nguyên tắc cá nhân</h4>
+                                <div class="principles-grid">
+                                    <div class="principle-card">
+                                        <div class="principle-num">1</div>
+                                        <h5>Chủ thể tư duy <span class="principle-en">(Mind First, AI Second)</span></h5>
+                                        <p>Luôn suy nghĩ và cấu trúc bài viết trước khi chạm vào AI. AI chỉ dùng để phản biện và mở rộng.</p>
+                                    </div>
+                                    <div class="principle-card">
+                                        <div class="principle-num">2</div>
+                                        <h5>Kiểm chứng độc lập <span class="principle-en">(The Fact-Checker)</span></h5>
+                                        <p>Coi mọi thông tin AI là giả thuyết cho đến khi tự mình xác minh bằng nguồn hàn lâm uy tín.</p>
+                                    </div>
+                                    <div class="principle-card">
+                                        <div class="principle-num">3</div>
+                                        <h5>Minh bạch &amp; Trích dẫn <span class="principle-en">(Transparency)</span></h5>
+                                        <p>Không giấu diếm việc sử dụng AI. Ghi rõ ở phần phụ lục, trích dẫn theo chuẩn APA/MLA.</p>
+                                    </div>
+                                    <div class="principle-card">
+                                        <div class="principle-num">4</div>
+                                        <h5>Thẩm mỹ ngôn từ <span class="principle-en">(Human Voice)</span></h5>
+                                        <p>Sản phẩm phải mang bản sắc văn phong cá nhân. Không sao chép nguyên văn từ AI.</p>
+                                    </div>
+                                    <div class="principle-card">
+                                        <div class="principle-num">5</div>
+                                        <h5>Không đi tắt <span class="principle-en">(Skill-Building Priority)</span></h5>
+                                        <p>Không dùng AI trốn tránh kỹ năng buộc phải rèn luyện. Tự viết, tự code, chỉ dùng AI debug.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="detail-section">
+                                <h4><i class="fas fa-star"></i> Điểm nổi bật</h4>
+                                <p>"AI không tốt cũng không xấu, nó là tấm gương phản chiếu đạo đức của người sử dụng." Bảng so sánh 3 khối trường với phân tích điểm tiến bộ và hạn chế.</p>
+                            </div>
+                            <div class="detail-section skills-used">
+                                <h4><i class="fas fa-wrench"></i> Kỹ năng sử dụng</h4>
+                                <div class="skill-tags"><span>Đạo đức AI</span><span>Liêm chính học thuật</span><span>Phân tích chính sách</span><span>Tư duy phản biện</span><span>APA Citation</span></div>
+                            </div>
+                        </div>
+                        <div class="detail-actions">
+                            <a href="baitap/bai6.pdf" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Mở PDF</a>
+                            <a href="baitap/bai6.pdf" download class="btn btn-outline"><i class="fas fa-download"></i> Tải PDF</a>
+                            <button class="btn btn-ghost" data-pdf="baitap/bai6.pdf"><i class="fas fa-eye"></i> Preview</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-section" data-aos="fade-up">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-book"></i></div>
+                    <span class="stat-number counter" data-target="6">0</span>
+                    <span class="stat-label">Bài tập hoàn thành</span>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-tools"></i></div>
+                    <span class="stat-number counter" data-target="12">0</span>
+                    <span class="stat-label">Công cụ sử dụng</span>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                    <span class="stat-number counter" data-target="120">0</span>
+                    <span class="stat-label">Giờ học tập</span>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-file-pdf"></i></div>
+                    <span class="stat-number counter" data-target="50">0</span>
+                    <span class="stat-label">Trang tài liệu</span>
+                </div>
+            </div>
+
+            <!-- Achievement Badges -->
+            <div class="achievements-section" data-aos="fade-up">
+                <h3 class="subsection-title"><i class="fas fa-award"></i> Achievement Badges</h3>
+                <div class="achievements-grid">
+                    <div class="achievement-badge" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="badge-icon"><i class="fas fa-folder-open"></i></div>
+                        <div class="badge-info"><h4>File Master</h4><p>Thành thạo quản lý tệp tin</p></div>
+                    </div>
+                    <div class="achievement-badge" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="badge-icon"><i class="fas fa-microscope"></i></div>
+                        <div class="badge-info"><h4>Research Pro</h4><p>Tìm kiếm &amp; đánh giá nguồn tin</p></div>
+                    </div>
+                    <div class="achievement-badge" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="badge-icon"><i class="fas fa-terminal"></i></div>
+                        <div class="badge-info"><h4>Prompt Wizard</h4><p>Kỹ thuật viết prompt nâng cao</p></div>
+                    </div>
+                    <div class="achievement-badge" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="badge-icon"><i class="fas fa-handshake"></i></div>
+                        <div class="badge-info"><h4>Team Player</h4><p>Hợp tác trực tuyến hiệu quả</p></div>
+                    </div>
+                    <div class="achievement-badge" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="badge-icon"><i class="fas fa-wand-sparkles"></i></div>
+                        <div class="badge-info"><h4>AI Creator</h4><p>Sáng tạo nội dung số với AI</p></div>
+                    </div>
+                    <div class="achievement-badge" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="badge-icon"><i class="fas fa-scale-balanced"></i></div>
+                        <div class="badge-info"><h4>Ethics Guardian</h4><p>AI có trách nhiệm &amp; liêm chính</p></div>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== REFLECTION SECTION ==================== -->
+    <section id="reflection" class="section" aria-label="Trang tổng kết">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-terminal"></i> cat reflection.md</span>
+                <h2 class="section-title">Tổng Kết &amp; Cảm Nhận</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="reflection-grid">
+                <div class="reflection-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-glow"></div>
+                    <div class="reflection-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Điều đã học được</h3>
+                    <ul>
+                        <li>Tư duy hệ thống về công nghệ số — từ thao tác cơ bản đến ứng dụng AI nâng cao</li>
+                        <li>Kỹ năng tìm kiếm, đánh giá và tổng hợp thông tin học thuật một cách khoa học</li>
+                        <li>Prompt Engineering — nghệ thuật giao tiếp hiệu quả với AI</li>
+                        <li>Hợp tác trực tuyến chuyên nghiệp với các công cụ quản lý dự án</li>
+                        <li>Sáng tạo nội dung số bằng bộ ba AI: Gemini + Midjourney + Canva</li>
+                        <li>Đạo đức và liêm chính học thuật trong kỷ nguyên AI</li>
+                    </ul>
+                </div>
+
+                <div class="reflection-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-glow"></div>
+                    <div class="reflection-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Kỹ năng quan trọng nhất</h3>
+                    <ul>
+                        <li><strong>Tư duy phản biện:</strong> Đánh giá và phân tích thông tin đa nguồn</li>
+                        <li><strong>Prompt Engineering:</strong> Role-playing, negative constraints, step-by-step</li>
+                        <li><strong>Sáng tạo với AI:</strong> Agile Creative Loop với bộ ba công cụ AI</li>
+                        <li><strong>Liêm chính số:</strong> 5 nguyên tắc cá nhân về sử dụng AI có trách nhiệm</li>
+                        <li><strong>Cộng tác số:</strong> Làm việc nhóm hiệu quả với Excel, Trello, Drive</li>
+                    </ul>
+                </div>
+
+                <div class="reflection-card highlight-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-glow"></div>
+                    <div class="reflection-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Điểm tâm đắc nhất</h3>
+                    <div class="quote-block">
+                        <p>"Cấu trúc prompt phản ánh chính xác cấu trúc tư duy của người viết. Bạn không thể nhận được một câu trả lời sắc sảo từ một câu hỏi hời hợt."</p>
+                    </div>
+                    <p>Kẻ chiến thắng trong kỷ nguyên AI không phải là người giỏi AI nhất, mà là người có tư duy hệ thống — biết dùng bộ não logic của máy móc để giải phóng linh hồn sáng tạo của con người.</p>
+                </div>
+
+                <div class="reflection-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-glow"></div>
+                    <div class="reflection-icon"><i class="fas fa-mountain"></i></div>
+                    <h3>Thách thức &amp; Cách vượt qua</h3>
+                    <ul>
+                        <li><strong>Prompt Engineering:</strong> Prompt quá đơn giản → Học gán vai, thêm ràng buộc</li>
+                        <li><strong>Đánh giá nguồn:</strong> Khó phân biệt → Áp dụng tiêu chí đa chiều</li>
+                        <li><strong>AI tạo sinh:</strong> "Bẫy trung bình cộng" → Chỉnh sửa từ nguồn chính thống</li>
+                        <li><strong>Đạo đức:</strong> Ranh giới mong manh → Xây dựng 5 nguyên tắc rõ ràng</li>
+                    </ul>
+                </div>
+
+                <div class="reflection-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card-glow"></div>
+                    <div class="reflection-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Định hướng tương lai</h3>
+                    <ul>
+                        <li>Ứng dụng AI trong giảng dạy và dịch thuật ngôn ngữ Hàn Quốc</li>
+                        <li>Phát triển kỹ năng sáng tạo nội dung số đa nền tảng</li>
+                        <li>Theo đuổi mô hình "Cộng sinh Thích ứng" với AI</li>
+                        <li>Đóng góp nghiên cứu AI có trách nhiệm trong giáo dục đại học</li>
+                        <li>Xây dựng và chia sẻ kiến thức số qua Portfolio tiếp theo</li>
+                    </ul>
+                </div>
+
+                <div class="reflection-card thanks-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card-glow"></div>
+                    <div class="reflection-icon"><i class="fas fa-hands-praying"></i></div>
+                    <h3>Lời cảm ơn</h3>
+                    <p>Xin chân thành cảm ơn các thầy cô giảng viên môn "Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo" tại ULIS - ĐHQGHN đã tạo ra môi trường học tập sáng tạo.</p>
+                    <p>Cảm ơn các bạn trong nhóm đã cùng nhau hợp tác và hoàn thành các bài tập.</p>
+                    <p>Portfolio này không chỉ là bài tập cuối kỳ, mà còn là dấu mốc trên hành trình trở thành một công dân số có trách nhiệm.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer id="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo"><i class="fas fa-atom"></i> <span>CyberLib</span></div>
+                    <p>Digital Portfolio — Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</p>
+                    <p class="footer-school">ULIS — Đại học Quốc gia Hà Nội</p>
+                </div>
+                <div class="footer-info">
+                    <h4>Thông tin liên hệ</h4>
+                    <ul>
+                        <li><i class="fas fa-user"></i> Vương Mai Phương</li>
+                        <li><i class="fas fa-graduation-cap"></i> Ngôn ngữ Hàn</li>
+                        <li><i class="fas fa-university"></i> Trường ĐH Ngoại ngữ - ĐHQGHN</li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Vương Mai Phương | ULIS - ĐHQGHN. Built with <i class="fas fa-heart" style="color: var(--accent);"></i></p>
+                <p class="footer-tech">HTML5 · CSS3 · JavaScript ES6 · GitHub Pages</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button id="back-to-top" aria-label="Quay về đầu trang" title="Lên đầu trang">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+
+    <!-- ==================== PDF MODAL ==================== -->
+    <div id="pdf-modal" class="pdf-modal" role="dialog" aria-modal="true" aria-label="Xem trước PDF">
+        <div class="pdf-modal-overlay"></div>
+        <div class="pdf-modal-content">
+            <div class="pdf-modal-header">
+                <div class="pdf-modal-title"><i class="fas fa-file-pdf"></i> Xem trước tài liệu</div>
+                <button class="pdf-modal-close modal-close" aria-label="Đóng"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="pdf-modal-body">
+                <iframe id="pdf-frame" src="" title="PDF Preview" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+</html>
