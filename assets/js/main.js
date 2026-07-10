@@ -268,7 +268,7 @@
     if (!el) return { init() {} };
 
     const PHRASES = [
-      'Sinh viên ULIS - ĐHQGHN',
+      'Sinh viên Trường Đại học Ngoại Ngữ - ĐHQGHN',
       'Khám phá Công nghệ số',
       'Ứng dụng Trí tuệ nhân tạo',
       'Sáng tạo & Liêm chính'

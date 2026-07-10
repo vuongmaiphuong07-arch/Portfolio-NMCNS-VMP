@@ -774,6 +774,7 @@ section {
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: 28% center;
   border: 3px solid rgba(0, 212, 255, 0.3);
   box-shadow:
     0 0 30px rgba(0, 212, 255, 0.15),
@@ -4122,6 +4123,7 @@ mark,
   height: 80px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: 28% center;
   border: 3px solid var(--primary);
 }
 .bio-info h3 {
