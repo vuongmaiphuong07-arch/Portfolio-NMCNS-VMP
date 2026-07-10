@@ -4200,6 +4200,16 @@ mark,
   .about-grid {
     grid-template-columns: 1fr;
   }
+  .bio-header {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 16px;
+  }
+  .bio-major,
+  .bio-school {
+    justify-content: center;
+  }
 }
 .about-card {
   padding: 32px;
