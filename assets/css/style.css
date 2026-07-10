@@ -4386,7 +4386,19 @@ mark,
 @media (max-width: 768px) {
   .footer-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 32px;
+    text-align: center;
+  }
+  .footer-brand {
+    text-align: center;
+  }
+  .footer-logo {
+    justify-content: center;
+  }
+  .footer-info ul {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 .footer-logo {
